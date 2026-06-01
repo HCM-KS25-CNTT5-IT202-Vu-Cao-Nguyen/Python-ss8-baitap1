@@ -1,0 +1,81 @@
+Bắt đầu chương trình
+
+Khởi tạo:
+    username = ""
+    title = ""
+    description = ""
+    hashtags = ""
+
+Lặp vô hạn
+
+    Hiển thị menu
+
+    Nhập lựa chọn
+
+    Nếu lựa chọn không phải số
+        Thông báo lỗi
+        Quay lại menu
+
+    Nếu lựa chọn ngoài khoảng 1-5
+        Thông báo lỗi
+        Quay lại menu
+
+    Nếu chọn 1
+        Nhập username
+        Kiểm tra rỗng
+
+        Nhập title
+
+        Nhập description
+        Kiểm tra rỗng
+
+        Nhập hashtags
+
+        Chuẩn hóa dữ liệu
+
+        Hiển thị báo cáo thống kê
+
+    Nếu chọn 2
+        Kiểm tra username đã tồn tại chưa
+
+        Chuẩn hóa:
+            strip()
+            lower()
+            thêm @
+
+        Hiển thị kết quả
+
+    Nếu chọn 3
+        Nhập hashtag
+
+        Kiểm tra:
+            rỗng
+            bắt đầu bằng #
+            không chứa khoảng trắng
+            độ dài >= 2
+            ký tự hợp lệ
+
+        Nếu hợp lệ
+            thêm vào danh sách hashtag
+
+    Nếu chọn 4
+        Kiểm tra description tồn tại
+
+        Nhập từ khóa cần tìm
+
+        Nhập từ khóa thay thế
+
+        Đếm số lần xuất hiện
+
+        Nếu có
+            thay thế bằng replace()
+            hiển thị kết quả
+
+        Ngược lại
+            thông báo không tìm thấy
+
+    Nếu chọn 5
+        Hiển thị "Thoát chương trình"
+        Kết thúc vòng lặp
+
+Kết thúc chương trình
